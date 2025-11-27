@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do List</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header-row">
+  <div class="title">TO-DO LIST</div>
+  <div class="hamburger" id="hamburger">&#9776;</div>
+</header>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Menu</h2>
+  <div class="filters">
+    <button id="allFilter" class="active">All</button>
+    <button id="activeFilter">Active</button>
+    <button id="completedFilter">Completed</button>
+  </div>
+  <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+</div>
+
+<!-- Dashboard -->
+<div class="dashboard">
+  <!-- Activity Cards -->
+  <div class="activity-cards">
+    <div class="card total-tasks" id="totalTasks">0</div>
+    <div class="card completed-tasks" id="completedTasks">0</div>
+    <div class="card pending-tasks" id="pendingTasks">0</div>
+    <div class="progress-circle">
+      <svg width="120" height="120">
+        <circle cx="60" cy="60" r="55" stroke="#26a69a" stroke-width="10" fill="none" id="progress"/>
+      </svg>
+      <div class="progress-text">0%</div>
+    </div>
+  </div>
+
+  <!-- Option Boxes -->
+  <div class="option-boxes">
+    <div class="option-box">Option 1</div>
+    <div class="option-box">Option 2</div>
+    <div class="option-box">Option 3</div>
+  </div>
+
+  <!-- Input Section -->
+  <div class="input-section">
+    <textarea id="taskInput" placeholder="Add your tasks (comma or newline separated)"></textarea>
+    <button id="addTaskBtn">Add</button>
+  </div>
+
+  <!-- Task List -->
+  <ul class="task-list" id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
